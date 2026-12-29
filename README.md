@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @DanGarion
-- 👀 I’m interested in ... HomeLab
+- 👀 I’m interested in ... Self Hosting
 - 🌱 I’m currently learning ... whatever I need to learn
 - 💞️ I’m looking to collaborate on ... 
 - 📫 How to reach me ... daniel@dangarion.com
