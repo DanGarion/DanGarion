@@ -12,7 +12,7 @@ Self-hoster, slow runner, and dad in Oregon. I'm a product manager by day, and I
 
 ### 🔧 What I'm working on
 
-- **[strava-soundtrack](https://github.com/DanGarion/strava-soundtrack):** adds the music I listened to on a run to the activity in Strava and Garmin. Built with Claude Code.
+- **[activity-soundtrack](https://github.com/DanGarion/activity-soundtrack):** adds the music I listened to on a run to the activity in Strava and Garmin. Built with Claude Code.
 - Cleaning up my Docker stacks and retiring the services I only kept "just because I might some day"
 - A modded Minecraft server for friends
 
